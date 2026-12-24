@@ -18,8 +18,17 @@
 
 ## History
 
+### 🎓 Career
+
+- **2026.12 ~ now** Algorithm Labs - Forward Deployed Engineer
+- **2026.07 ~ 2026.08** SW Pioneer Program at University of Southern California (SPP 5기)
+- **2025.05 ~ 2026.03** 서울시립대학교 지능형소프트웨어공학 연구실 학부연구생
+- **2021.03 ~ 2027.07** 서울시립대학교 컴퓨터과학부 
+
 ### 🏆 Awards
 
+- **2026.11** 네이버클라우드 아카데미 '소버린 AI Literacy' (우수 프로젝트상)
+- **2026.07** University of Southern California IMSC Hackaton (Third place)
 - **2026.06** 2026.1학기 공학계열 종합설계(캡스톤디자인) 과목 우수작품 수상 (공학교육혁신센터장상)
 - **2025.11** 한국정보기술학회 추계종합학술대회 및 대학생논문경진대회 우수논문상 (동상)
 - **2025.09** 한국통신학회 제6회 한국 인공지능 학술대회 우수논문상
@@ -36,16 +45,7 @@
 - **2026.07 ~ 2026.08** LiveFact - 실시간팩트채킹서비스 (BE, AI)
 - **2025.09 ~ 2025.12** 미스터대박 — 소프트웨어공학프로젝트 (BE)
 - **2025.11** 빌리쿡 — SEOUL:ution Hackathon (PM, FE)
-- **2025.07 ~ 2025.12** OpenALOC 개발팀 (BE)
 - **2024.08 ~ 2024.11** LifeStock — 주식게임 투두리스트 (BE)
-
-### 🎓 Career
-
-- **2026.07 ~ 2026.08** SW Pioneer Program at University of Southern California (SPP 5기)
-- **2025.05 ~ 2026.03** 서울시립대학교 지능형소프트웨어공학 연구실 학부연구생
-- **2024.03 ~ now** 서울시립대학교 컴퓨터과학부 소모임 ALOC 부원
-- **2021.03 ~ 2021.12** 서울시립대학교 컴퓨터과학부 학생회 ReBoot 부원
-- **2021.03** 서울시립대학교 컴퓨터과학부 입학
 
 ### 🤝 Activity
 
@@ -54,8 +54,9 @@
 - **2025.08 ~ 2025.12** 대학혁신지원사업 공학특화실전문제연구팀
 - **2025.07** 서울시립대학교 차세대통신사업단 여름무선통신학교 (출라롱꼰 대학교 / 태국)
 - **2024.08 ~ 2024.11** Coss-Hub We-meet — Text Mining 활용 데이터 분석 및 신사업 아이디어 도출
+- **2024.03 ~ 2026.07** 서울시립대학교 컴퓨터과학부 소모임 ALOC 부원
+- **2021.03 ~ 2021.12** 서울시립대학교 컴퓨터과학부 학생회 ReBoot 부원
    
-
 
 ## ETC
 ![Solved.ac Profile](https://mazassumnida.wtf/api/v2/generate_badge?boj=qkrehgus09)
